@@ -1,0 +1,6 @@
+path: C:/Users/pardh/Downloads/MP/files
+train: train
+val: valid
+
+names:
+  0: drone
